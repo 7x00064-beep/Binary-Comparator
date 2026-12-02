@@ -26,13 +26,13 @@ pinout:
   ui[7]: "B3" # is the fourth number of the binary number B
 
   # Outputs
-  uo[0]: "o0" # The number (A) is greater than the number (B). It can be observed by activating LED A on the display.
+  uo[0]: "A>B" # The number (A) is greater than the number (B). It can be observed by activating LED A on the display.
   uo[1]: ""
   uo[2]: ""
-  uo[3]: "o3" # The number (A) is smaller than the number (B) . It can be observed by activating LED D on the display.
+  uo[3]: "A<B" # The number (A) is smaller than the number (B) . It can be observed by activating LED D on the display.
   uo[4]: ""
   uo[5]: ""
-  uo[6]: "o6" # The number (A) is the same as the number (B) . It can be observed by activating LED G on the display.
+  uo[6]: "A=B" # The number (A) is the same as the number (B) . It can be observed by activating LED G on the display.
   uo[7]: ""
 
   # Bidirectional pins
